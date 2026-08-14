@@ -1,0 +1,6 @@
+Download Link:
+https://www.microsoft.com/en-us/evalcenter/download-sql-server-2022
+
+Steps for setup:
+https://www.mssqltips.com/sqlservertip/7313/install-sql-server-2022/
+
